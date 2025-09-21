@@ -1,0 +1,251 @@
+order_id,order_date,customer_id,customer_name,product_id,product_name,category,subcategory,unit_price,quantity,discount,region,country,sales_rep,channel,total_sales
+ORD00001,2024-05-10,CUST015,Customer 15,P011,Backpack,Accessories,Bags,41.29,1,0.0,North,India,Aarav,Offline,41.29
+ORD00002,2022-11-27,CUST075,Customer 75,P004,LED Lamp,Electronics,Lighting,32.27,2,0.05,South,India,Ravi,Online,61.31
+ORD00003,2022-05-11,CUST022,Customer 22,P011,Backpack,Accessories,Bags,40.15,3,0.0,Central,India,Neha,Offline,120.45
+ORD00004,2024-08-13,CUST021,Customer 21,P001,Classic Chair,Furniture,Chairs,49.59,1,0.05,North,India,Neha,Online,47.11
+ORD00005,2022-09-10,CUST049,Customer 49,P004,LED Lamp,Electronics,Lighting,26.33,1,0.2,Central,India,Aarav,Online,21.06
+ORD00006,2022-07-09,CUST062,Customer 62,P012,Coffee Mug,Home,Kitchen,8.23,2,0.0,Central,India,Vikram,Online,16.46
+ORD00007,2024-04-11,CUST003,Customer 3,P008,Ballpoint Pen,Stationery,Pens,1.53,1,0.0,Central,India,Karan,Online,1.53
+ORD00008,2023-08-24,CUST060,Customer 60,P013,Headphones,Electronics,Audio,62.49,1,0.0,South,India,Vikram,Offline,62.49
+ORD00009,2023-07-19,CUST002,Customer 2,P005,Wireless Mouse,Electronics,Accessories,18.91,1,0.0,South,India,Pooja,Offline,18.91
+ORD00010,2022-02-04,CUST078,Customer 78,P002,Comfort Sofa,Furniture,Sofas,435.95,1,0.0,North,India,Vikram,Online,435.95
+ORD00011,2024-10-22,CUST006,Customer 6,P006,Water Bottle,Home,Kitchen,10.15,1,0.1,East,India,Karan,Online,9.13
+ORD00012,2022-06-11,CUST074,Customer 74,P012,Coffee Mug,Home,Kitchen,7.43,2,0.0,West,India,Neha,Offline,14.86
+ORD00013,2024-03-26,CUST015,Customer 15,P002,Comfort Sofa,Furniture,Sofas,396.69,1,0.0,Central,India,Karan,Offline,396.69
+ORD00014,2024-12-12,CUST024,Customer 24,P010,T-Shirt,Apparel,Clothing,14.77,1,0.0,South,India,Neha,Online,14.77
+ORD00015,2023-01-15,CUST041,Customer 41,P011,Backpack,Accessories,Bags,38.3,1,0.0,South,India,Karan,Online,38.3
+ORD00016,2023-10-10,CUST063,Customer 63,P014,Smartwatch,Electronics,Wearables,126.65,2,0.05,South,India,Neha,Offline,240.63
+ORD00017,2023-02-23,CUST033,Customer 33,P005,Wireless Mouse,Electronics,Accessories,20.18,2,0.15,West,India,Sneha,Online,34.31
+ORD00018,2022-07-20,CUST072,Customer 72,P006,Water Bottle,Home,Kitchen,10.08,1,0.0,East,India,Pooja,Offline,10.08
+ORD00019,2023-05-18,CUST023,Customer 23,P012,Coffee Mug,Home,Kitchen,8.47,1,0.0,North,India,Ravi,Online,8.47
+ORD00020,2024-08-18,CUST047,Customer 47,P003,Office Desk,Furniture,Desks,211.8,2,0.1,West,India,Vikram,Offline,381.24
+ORD00021,2023-05-18,CUST014,Customer 14,P015,Yoga Mat,Sports,Fitness,29.2,1,0.0,Central,India,Pooja,Offline,29.2
+ORD00022,2024-05-13,CUST052,Customer 52,P014,Smartwatch,Electronics,Wearables,124.01,1,0.05,North,India,Pooja,Online,117.81
+ORD00023,2023-04-30,CUST023,Customer 23,P013,Headphones,Electronics,Audio,62.61,1,0.15,East,India,Vikram,Offline,53.22
+ORD00024,2023-08-01,CUST042,Customer 42,P002,Comfort Sofa,Furniture,Sofas,444.63,2,0.05,South,India,Sneha,Online,844.8
+ORD00025,2023-10-08,CUST028,Customer 28,P011,Backpack,Accessories,Bags,38.93,2,0.0,West,India,Vikram,Offline,77.86
+ORD00026,2022-07-09,CUST001,Customer 1,P003,Office Desk,Furniture,Desks,204.62,1,0.0,East,India,Ravi,Online,204.62
+ORD00027,2023-09-20,CUST077,Customer 77,P012,Coffee Mug,Home,Kitchen,6.93,1,0.0,Central,India,Karan,Offline,6.93
+ORD00028,2023-11-15,CUST024,Customer 24,P015,Yoga Mat,Sports,Fitness,25.42,3,0.0,Central,India,Vikram,Offline,76.26
+ORD00029,2023-03-18,CUST052,Customer 52,P004,LED Lamp,Electronics,Lighting,31.22,2,0.0,South,India,Anita,Online,62.44
+ORD00030,2024-08-09,CUST059,Customer 59,P013,Headphones,Electronics,Audio,56.83,1,0.0,North,India,Neha,Online,56.83
+ORD00031,2024-05-04,CUST001,Customer 1,P011,Backpack,Accessories,Bags,38.84,1,0.2,South,India,Vikram,Online,31.07
+ORD00032,2022-09-04,CUST068,Customer 68,P007,Notebook A4,Stationery,Notebooks,4.41,1,0.0,West,India,Anita,Offline,4.41
+ORD00033,2023-02-05,CUST038,Customer 38,P009,Running Shoes,Apparel,Footwear,85.6,1,0.0,North,India,Neha,Offline,85.6
+ORD00034,2024-01-22,CUST016,Customer 16,P013,Headphones,Electronics,Audio,55.79,2,0.0,East,India,Neha,Offline,111.58
+ORD00035,2023-04-09,CUST003,Customer 3,P007,Notebook A4,Stationery,Notebooks,4.88,1,0.0,South,India,Anita,Online,4.88
+ORD00036,2022-05-27,CUST020,Customer 20,P012,Coffee Mug,Home,Kitchen,8.34,1,0.0,East,India,Ravi,Online,8.34
+ORD00037,2024-07-17,CUST040,Customer 40,P014,Smartwatch,Electronics,Wearables,134.02,1,0.0,East,India,Pooja,Online,134.02
+ORD00038,2023-04-18,CUST050,Customer 50,P006,Water Bottle,Home,Kitchen,9.91,3,0.1,South,India,Aarav,Offline,26.76
+ORD00039,2022-09-20,CUST016,Customer 16,P008,Ballpoint Pen,Stationery,Pens,1.52,1,0.0,North,India,Neha,Offline,1.52
+ORD00040,2022-09-11,CUST012,Customer 12,P015,Yoga Mat,Sports,Fitness,26.62,1,0.1,East,India,Pooja,Online,23.96
+ORD00041,2024-10-11,CUST009,Customer 9,P004,LED Lamp,Electronics,Lighting,31.44,2,0.1,Central,India,Neha,Online,56.59
+ORD00042,2022-02-23,CUST033,Customer 33,P012,Coffee Mug,Home,Kitchen,7.56,1,0.0,West,India,Neha,Online,7.56
+ORD00043,2022-04-14,CUST025,Customer 25,P003,Office Desk,Furniture,Desks,218.11,2,0.0,West,India,Ravi,Offline,436.22
+ORD00044,2022-06-10,CUST068,Customer 68,P009,Running Shoes,Apparel,Footwear,81.89,1,0.0,Central,India,Vikram,Online,81.89
+ORD00045,2023-02-05,CUST033,Customer 33,P015,Yoga Mat,Sports,Fitness,25.78,1,0.0,Central,India,Pooja,Offline,25.78
+ORD00046,2022-02-07,CUST051,Customer 51,P007,Notebook A4,Stationery,Notebooks,5.19,2,0.05,East,India,Anita,Offline,9.86
+ORD00047,2022-08-14,CUST021,Customer 21,P002,Comfort Sofa,Furniture,Sofas,453.55,1,0.0,South,India,Pooja,Online,453.55
+ORD00048,2024-03-26,CUST019,Customer 19,P006,Water Bottle,Home,Kitchen,10.04,1,0.1,North,India,Pooja,Online,9.04
+ORD00049,2022-01-17,CUST044,Customer 44,P001,Classic Chair,Furniture,Chairs,49.43,1,0.15,North,India,Aarav,Online,42.02
+ORD00050,2023-05-12,CUST046,Customer 46,P002,Comfort Sofa,Furniture,Sofas,413.24,4,0.2,North,India,Sneha,Online,1322.37
+ORD00051,2024-09-19,CUST063,Customer 63,P009,Running Shoes,Apparel,Footwear,76.19,1,0.0,South,India,Karan,Offline,76.19
+ORD00052,2022-01-18,CUST025,Customer 25,P004,LED Lamp,Electronics,Lighting,29.09,1,0.1,Central,India,Ravi,Offline,26.18
+ORD00053,2023-11-17,CUST024,Customer 24,P004,LED Lamp,Electronics,Lighting,30.94,1,0.0,West,India,Vikram,Online,30.94
+ORD00054,2023-05-05,CUST002,Customer 2,P002,Comfort Sofa,Furniture,Sofas,377.45,1,0.1,North,India,Vikram,Offline,339.7
+ORD00055,2022-09-03,CUST048,Customer 48,P007,Notebook A4,Stationery,Notebooks,4.09,1,0.0,West,India,Anita,Online,4.09
+ORD00056,2023-02-12,CUST013,Customer 13,P011,Backpack,Accessories,Bags,40.93,1,0.0,North,India,Aarav,Offline,40.93
+ORD00057,2022-02-05,CUST045,Customer 45,P012,Coffee Mug,Home,Kitchen,7.77,2,0.0,East,India,Neha,Online,15.54
+ORD00058,2024-04-13,CUST032,Customer 32,P004,LED Lamp,Electronics,Lighting,29.8,1,0.0,South,India,Anita,Online,29.8
+ORD00059,2023-07-29,CUST062,Customer 62,P007,Notebook A4,Stationery,Notebooks,4.65,1,0.0,South,India,Karan,Offline,4.65
+ORD00060,2024-04-17,CUST015,Customer 15,P004,LED Lamp,Electronics,Lighting,27.57,1,0.0,North,India,Anita,Online,27.57
+ORD00061,2024-09-19,CUST008,Customer 8,P001,Classic Chair,Furniture,Chairs,48.2,1,0.0,Central,India,Aarav,Online,48.2
+ORD00062,2024-05-26,CUST047,Customer 47,P015,Yoga Mat,Sports,Fitness,25.84,2,0.0,South,India,Ravi,Offline,51.68
+ORD00063,2023-10-18,CUST013,Customer 13,P008,Ballpoint Pen,Stationery,Pens,1.49,1,0.05,West,India,Pooja,Offline,1.42
+ORD00064,2024-01-11,CUST062,Customer 62,P015,Yoga Mat,Sports,Fitness,24.38,2,0.05,North,India,Ravi,Offline,46.32
+ORD00065,2024-10-09,CUST001,Customer 1,P001,Classic Chair,Furniture,Chairs,49.15,1,0.0,West,India,Karan,Offline,49.15
+ORD00066,2023-07-14,CUST001,Customer 1,P005,Wireless Mouse,Electronics,Accessories,19.19,4,0.05,West,India,Anita,Online,72.92
+ORD00067,2023-08-04,CUST022,Customer 22,P004,LED Lamp,Electronics,Lighting,28.22,1,0.0,East,India,Pooja,Online,28.22
+ORD00068,2024-12-28,CUST047,Customer 47,P010,T-Shirt,Apparel,Clothing,15.17,1,0.1,Central,India,Aarav,Offline,13.65
+ORD00069,2024-10-08,CUST069,Customer 69,P001,Classic Chair,Furniture,Chairs,47.67,1,0.0,North,India,Anita,Online,47.67
+ORD00070,2022-12-23,CUST023,Customer 23,P001,Classic Chair,Furniture,Chairs,49.84,1,0.15,Central,India,Neha,Online,42.36
+ORD00071,2024-03-12,CUST052,Customer 52,P002,Comfort Sofa,Furniture,Sofas,427.75,1,0.1,Central,India,Neha,Online,384.98
+ORD00072,2023-05-31,CUST016,Customer 16,P007,Notebook A4,Stationery,Notebooks,4.18,1,0.05,North,India,Pooja,Online,3.97
+ORD00073,2023-05-12,CUST032,Customer 32,P010,T-Shirt,Apparel,Clothing,15.09,1,0.05,North,India,Vikram,Offline,14.34
+ORD00074,2024-08-14,CUST051,Customer 51,P015,Yoga Mat,Sports,Fitness,25.82,2,0.05,East,India,Pooja,Offline,49.06
+ORD00075,2024-12-02,CUST044,Customer 44,P004,LED Lamp,Electronics,Lighting,28.67,1,0.0,East,India,Vikram,Online,28.67
+ORD00076,2024-01-24,CUST035,Customer 35,P011,Backpack,Accessories,Bags,38.59,1,0.05,East,India,Anita,Offline,36.66
+ORD00077,2023-08-28,CUST026,Customer 26,P015,Yoga Mat,Sports,Fitness,23.58,1,0.0,North,India,Aarav,Offline,23.58
+ORD00078,2024-04-05,CUST075,Customer 75,P010,T-Shirt,Apparel,Clothing,15.96,2,0.05,Central,India,Neha,Online,30.32
+ORD00079,2024-10-17,CUST036,Customer 36,P009,Running Shoes,Apparel,Footwear,82.2,2,0.2,South,India,Karan,Online,131.52
+ORD00080,2024-09-04,CUST024,Customer 24,P015,Yoga Mat,Sports,Fitness,24.1,2,0.0,East,India,Neha,Online,48.2
+ORD00081,2022-10-06,CUST030,Customer 30,P006,Water Bottle,Home,Kitchen,10.0,2,0.0,East,India,Ravi,Offline,20.0
+ORD00082,2023-11-30,CUST019,Customer 19,P014,Smartwatch,Electronics,Wearables,136.04,1,0.0,Central,India,Karan,Online,136.04
+ORD00083,2022-03-17,CUST009,Customer 9,P011,Backpack,Accessories,Bags,40.64,4,0.0,Central,India,Karan,Online,162.56
+ORD00084,2022-05-24,CUST069,Customer 69,P015,Yoga Mat,Sports,Fitness,24.83,1,0.0,South,India,Karan,Online,24.83
+ORD00085,2024-06-09,CUST053,Customer 53,P015,Yoga Mat,Sports,Fitness,25.77,1,0.0,North,India,Ravi,Offline,25.77
+ORD00086,2024-07-23,CUST014,Customer 14,P005,Wireless Mouse,Electronics,Accessories,20.11,1,0.0,Central,India,Pooja,Offline,20.11
+ORD00087,2024-01-03,CUST075,Customer 75,P004,LED Lamp,Electronics,Lighting,30.91,1,0.0,East,India,Anita,Offline,30.91
+ORD00088,2022-06-19,CUST009,Customer 9,P015,Yoga Mat,Sports,Fitness,26.69,2,0.05,North,India,Neha,Offline,50.71
+ORD00089,2022-01-29,CUST037,Customer 37,P014,Smartwatch,Electronics,Wearables,132.89,2,0.1,East,India,Aarav,Online,239.2
+ORD00090,2023-05-26,CUST071,Customer 71,P006,Water Bottle,Home,Kitchen,9.26,5,0.1,South,India,Karan,Online,41.67
+ORD00091,2024-12-29,CUST031,Customer 31,P012,Coffee Mug,Home,Kitchen,7.06,2,0.0,West,India,Vikram,Online,14.12
+ORD00092,2022-02-08,CUST067,Customer 67,P002,Comfort Sofa,Furniture,Sofas,391.99,1,0.0,North,India,Ravi,Online,391.99
+ORD00093,2024-12-17,CUST020,Customer 20,P014,Smartwatch,Electronics,Wearables,138.25,1,0.2,East,India,Ravi,Offline,110.6
+ORD00094,2024-04-03,CUST033,Customer 33,P003,Office Desk,Furniture,Desks,207.19,1,0.2,North,India,Karan,Offline,165.75
+ORD00095,2023-11-16,CUST032,Customer 32,P015,Yoga Mat,Sports,Fitness,22.62,1,0.15,North,India,Sneha,Online,19.23
+ORD00096,2024-02-03,CUST036,Customer 36,P011,Backpack,Accessories,Bags,41.19,1,0.2,South,India,Neha,Offline,32.95
+ORD00097,2022-02-16,CUST049,Customer 49,P013,Headphones,Electronics,Audio,58.69,1,0.0,Central,India,Vikram,Online,58.69
+ORD00098,2023-10-18,CUST057,Customer 57,P015,Yoga Mat,Sports,Fitness,27.31,3,0.15,South,India,Ravi,Online,69.64
+ORD00099,2024-02-23,CUST072,Customer 72,P015,Yoga Mat,Sports,Fitness,23.9,1,0.0,West,India,Aarav,Online,23.9
+ORD00100,2023-11-07,CUST008,Customer 8,P012,Coffee Mug,Home,Kitchen,7.9,1,0.0,East,India,Vikram,Online,7.9
+ORD00101,2024-01-02,CUST041,Customer 41,P005,Wireless Mouse,Electronics,Accessories,19.18,1,0.0,South,India,Neha,Offline,19.18
+ORD00102,2023-04-06,CUST029,Customer 29,P014,Smartwatch,Electronics,Wearables,119.2,1,0.0,North,India,Anita,Online,119.2
+ORD00103,2023-01-25,CUST069,Customer 69,P004,LED Lamp,Electronics,Lighting,28.01,3,0.1,West,India,Sneha,Offline,75.63
+ORD00104,2024-05-26,CUST005,Customer 5,P014,Smartwatch,Electronics,Wearables,141.89,1,0.0,South,India,Pooja,Online,141.89
+ORD00105,2024-12-24,CUST018,Customer 18,P011,Backpack,Accessories,Bags,36.56,4,0.1,South,India,Vikram,Offline,131.62
+ORD00106,2022-04-15,CUST001,Customer 1,P005,Wireless Mouse,Electronics,Accessories,20.82,1,0.0,North,India,Karan,Offline,20.82
+ORD00107,2023-04-21,CUST069,Customer 69,P011,Backpack,Accessories,Bags,43.02,3,0.1,Central,India,Vikram,Offline,116.15
+ORD00108,2023-04-02,CUST001,Customer 1,P001,Classic Chair,Furniture,Chairs,50.77,4,0.05,North,India,Karan,Online,192.93
+ORD00109,2023-03-25,CUST032,Customer 32,P010,T-Shirt,Apparel,Clothing,15.0,1,0.1,East,India,Aarav,Online,13.5
+ORD00110,2022-09-25,CUST065,Customer 65,P010,T-Shirt,Apparel,Clothing,14.68,1,0.0,West,India,Sneha,Offline,14.68
+ORD00111,2024-02-02,CUST057,Customer 57,P007,Notebook A4,Stationery,Notebooks,4.37,1,0.1,Central,India,Neha,Offline,3.93
+ORD00112,2023-08-01,CUST075,Customer 75,P015,Yoga Mat,Sports,Fitness,28.16,1,0.0,Central,India,Pooja,Offline,28.16
+ORD00113,2024-02-03,CUST038,Customer 38,P001,Classic Chair,Furniture,Chairs,54.02,1,0.0,West,India,Aarav,Online,54.02
+ORD00114,2022-09-06,CUST038,Customer 38,P006,Water Bottle,Home,Kitchen,10.63,1,0.15,West,India,Neha,Offline,9.04
+ORD00115,2023-06-26,CUST051,Customer 51,P010,T-Shirt,Apparel,Clothing,15.73,1,0.1,East,India,Neha,Offline,14.16
+ORD00116,2024-02-24,CUST069,Customer 69,P009,Running Shoes,Apparel,Footwear,82.57,5,0.0,East,India,Vikram,Offline,412.85
+ORD00117,2022-07-24,CUST043,Customer 43,P007,Notebook A4,Stationery,Notebooks,4.47,1,0.0,East,India,Ravi,Online,4.47
+ORD00118,2022-04-05,CUST075,Customer 75,P007,Notebook A4,Stationery,Notebooks,4.48,1,0.05,West,India,Ravi,Offline,4.26
+ORD00119,2022-12-26,CUST004,Customer 4,P007,Notebook A4,Stationery,Notebooks,4.67,1,0.05,Central,India,Aarav,Offline,4.44
+ORD00120,2022-03-02,CUST051,Customer 51,P005,Wireless Mouse,Electronics,Accessories,19.22,1,0.0,South,India,Vikram,Offline,19.22
+ORD00121,2023-08-27,CUST042,Customer 42,P008,Ballpoint Pen,Stationery,Pens,1.49,1,0.0,West,India,Anita,Online,1.49
+ORD00122,2024-03-04,CUST047,Customer 47,P009,Running Shoes,Apparel,Footwear,75.85,1,0.0,West,India,Ravi,Online,75.85
+ORD00123,2022-12-16,CUST063,Customer 63,P005,Wireless Mouse,Electronics,Accessories,19.67,1,0.15,Central,India,Sneha,Online,16.72
+ORD00124,2023-06-10,CUST028,Customer 28,P014,Smartwatch,Electronics,Wearables,130.22,1,0.0,South,India,Karan,Online,130.22
+ORD00125,2022-12-31,CUST026,Customer 26,P013,Headphones,Electronics,Audio,61.72,1,0.0,South,India,Ravi,Online,61.72
+ORD00126,2024-03-16,CUST015,Customer 15,P001,Classic Chair,Furniture,Chairs,50.77,1,0.05,South,India,Anita,Online,48.23
+ORD00127,2022-01-28,CUST074,Customer 74,P008,Ballpoint Pen,Stationery,Pens,1.59,1,0.0,West,India,Pooja,Offline,1.59
+ORD00128,2023-06-21,CUST017,Customer 17,P008,Ballpoint Pen,Stationery,Pens,1.52,1,0.0,West,India,Pooja,Online,1.52
+ORD00129,2022-03-08,CUST018,Customer 18,P011,Backpack,Accessories,Bags,40.14,1,0.05,North,India,Neha,Offline,38.13
+ORD00130,2024-01-18,CUST042,Customer 42,P004,LED Lamp,Electronics,Lighting,28.7,1,0.0,South,India,Anita,Online,28.7
+ORD00131,2022-11-11,CUST070,Customer 70,P009,Running Shoes,Apparel,Footwear,74.4,1,0.0,South,India,Neha,Offline,74.4
+ORD00132,2023-09-16,CUST004,Customer 4,P003,Office Desk,Furniture,Desks,205.12,2,0.0,West,India,Sneha,Offline,410.24
+ORD00133,2022-12-16,CUST024,Customer 24,P010,T-Shirt,Apparel,Clothing,13.12,5,0.0,Central,India,Vikram,Offline,65.6
+ORD00134,2023-04-13,CUST075,Customer 75,P015,Yoga Mat,Sports,Fitness,25.85,2,0.1,South,India,Anita,Offline,46.53
+ORD00135,2024-05-30,CUST051,Customer 51,P005,Wireless Mouse,Electronics,Accessories,20.05,1,0.0,South,India,Karan,Offline,20.05
+ORD00136,2022-06-22,CUST044,Customer 44,P011,Backpack,Accessories,Bags,41.65,1,0.2,South,India,Karan,Offline,33.32
+ORD00137,2024-04-15,CUST019,Customer 19,P002,Comfort Sofa,Furniture,Sofas,411.78,1,0.05,East,India,Pooja,Offline,391.19
+ORD00138,2023-10-16,CUST064,Customer 64,P006,Water Bottle,Home,Kitchen,9.58,1,0.0,East,India,Neha,Online,9.58
+ORD00139,2024-04-24,CUST003,Customer 3,P003,Office Desk,Furniture,Desks,198.02,1,0.0,South,India,Vikram,Online,198.02
+ORD00140,2022-06-21,CUST002,Customer 2,P012,Coffee Mug,Home,Kitchen,7.83,1,0.1,South,India,Neha,Offline,7.05
+ORD00141,2022-11-17,CUST063,Customer 63,P007,Notebook A4,Stationery,Notebooks,4.75,1,0.0,East,India,Anita,Offline,4.75
+ORD00142,2022-11-14,CUST060,Customer 60,P001,Classic Chair,Furniture,Chairs,51.92,4,0.0,South,India,Vikram,Offline,207.68
+ORD00143,2023-01-11,CUST075,Customer 75,P015,Yoga Mat,Sports,Fitness,25.1,1,0.1,Central,India,Aarav,Offline,22.59
+ORD00144,2024-05-22,CUST014,Customer 14,P008,Ballpoint Pen,Stationery,Pens,1.49,2,0.1,North,India,Sneha,Offline,2.68
+ORD00145,2022-01-05,CUST078,Customer 78,P013,Headphones,Electronics,Audio,53.37,2,0.0,West,India,Vikram,Online,106.74
+ORD00146,2022-10-23,CUST072,Customer 72,P008,Ballpoint Pen,Stationery,Pens,1.53,1,0.0,South,India,Karan,Offline,1.53
+ORD00147,2023-02-26,CUST023,Customer 23,P008,Ballpoint Pen,Stationery,Pens,1.65,1,0.0,North,India,Vikram,Offline,1.65
+ORD00148,2024-03-31,CUST051,Customer 51,P011,Backpack,Accessories,Bags,36.83,1,0.0,West,India,Ravi,Offline,36.83
+ORD00149,2023-08-02,CUST007,Customer 7,P015,Yoga Mat,Sports,Fitness,26.13,1,0.1,South,India,Aarav,Offline,23.52
+ORD00150,2023-04-23,CUST027,Customer 27,P010,T-Shirt,Apparel,Clothing,15.82,2,0.0,Central,India,Aarav,Online,31.64
+ORD00151,2024-10-17,CUST027,Customer 27,P011,Backpack,Accessories,Bags,43.01,2,0.0,West,India,Ravi,Offline,86.02
+ORD00152,2024-03-16,CUST013,Customer 13,P003,Office Desk,Furniture,Desks,203.51,1,0.1,North,India,Karan,Offline,183.16
+ORD00153,2022-08-04,CUST052,Customer 52,P006,Water Bottle,Home,Kitchen,10.63,1,0.0,South,India,Anita,Offline,10.63
+ORD00154,2024-04-23,CUST045,Customer 45,P006,Water Bottle,Home,Kitchen,9.77,2,0.05,West,India,Karan,Offline,18.56
+ORD00155,2024-01-25,CUST036,Customer 36,P005,Wireless Mouse,Electronics,Accessories,17.91,1,0.0,North,India,Anita,Online,17.91
+ORD00156,2024-05-21,CUST038,Customer 38,P012,Coffee Mug,Home,Kitchen,8.1,1,0.0,Central,India,Aarav,Offline,8.1
+ORD00157,2022-12-12,CUST046,Customer 46,P004,LED Lamp,Electronics,Lighting,31.13,1,0.0,North,India,Aarav,Online,31.13
+ORD00158,2024-09-19,CUST060,Customer 60,P004,LED Lamp,Electronics,Lighting,30.31,1,0.0,South,India,Aarav,Online,30.31
+ORD00159,2024-10-04,CUST068,Customer 68,P004,LED Lamp,Electronics,Lighting,31.8,1,0.0,South,India,Anita,Online,31.8
+ORD00160,2022-02-20,CUST029,Customer 29,P010,T-Shirt,Apparel,Clothing,15.5,1,0.1,South,India,Anita,Offline,13.95
+ORD00161,2024-02-18,CUST023,Customer 23,P013,Headphones,Electronics,Audio,59.0,1,0.0,East,India,Ravi,Online,59.0
+ORD00162,2024-09-09,CUST057,Customer 57,P013,Headphones,Electronics,Audio,58.58,1,0.0,South,India,Karan,Online,58.58
+ORD00163,2023-01-06,CUST040,Customer 40,P010,T-Shirt,Apparel,Clothing,13.81,2,0.0,North,India,Karan,Offline,27.62
+ORD00164,2022-11-09,CUST026,Customer 26,P007,Notebook A4,Stationery,Notebooks,4.82,1,0.0,South,India,Neha,Online,4.82
+ORD00165,2023-06-21,CUST075,Customer 75,P002,Comfort Sofa,Furniture,Sofas,397.69,1,0.15,East,India,Neha,Online,338.04
+ORD00166,2023-10-02,CUST043,Customer 43,P006,Water Bottle,Home,Kitchen,10.39,1,0.15,Central,India,Vikram,Offline,8.83
+ORD00167,2023-10-26,CUST025,Customer 25,P002,Comfort Sofa,Furniture,Sofas,345.2,3,0.0,Central,India,Sneha,Online,1035.6
+ORD00168,2022-03-04,CUST022,Customer 22,P014,Smartwatch,Electronics,Wearables,129.64,1,0.0,West,India,Anita,Online,129.64
+ORD00169,2024-12-08,CUST071,Customer 71,P007,Notebook A4,Stationery,Notebooks,4.49,1,0.1,East,India,Anita,Online,4.04
+ORD00170,2024-12-22,CUST061,Customer 61,P007,Notebook A4,Stationery,Notebooks,4.6,1,0.0,South,India,Karan,Offline,4.6
+ORD00171,2024-09-16,CUST051,Customer 51,P008,Ballpoint Pen,Stationery,Pens,1.51,1,0.0,West,India,Karan,Offline,1.51
+ORD00172,2023-03-05,CUST030,Customer 30,P014,Smartwatch,Electronics,Wearables,129.05,2,0.0,South,India,Neha,Offline,258.1
+ORD00173,2024-02-08,CUST078,Customer 78,P015,Yoga Mat,Sports,Fitness,25.28,1,0.0,West,India,Pooja,Offline,25.28
+ORD00174,2024-08-04,CUST063,Customer 63,P010,T-Shirt,Apparel,Clothing,16.36,1,0.0,Central,India,Vikram,Offline,16.36
+ORD00175,2022-02-24,CUST003,Customer 3,P001,Classic Chair,Furniture,Chairs,46.47,1,0.0,West,India,Sneha,Online,46.47
+ORD00176,2022-03-28,CUST055,Customer 55,P008,Ballpoint Pen,Stationery,Pens,1.44,1,0.05,South,India,Sneha,Offline,1.37
+ORD00177,2024-10-28,CUST065,Customer 65,P006,Water Bottle,Home,Kitchen,9.18,1,0.0,East,India,Karan,Online,9.18
+ORD00178,2022-11-24,CUST054,Customer 54,P009,Running Shoes,Apparel,Footwear,81.35,1,0.0,South,India,Neha,Online,81.35
+ORD00179,2024-12-10,CUST008,Customer 8,P012,Coffee Mug,Home,Kitchen,7.89,2,0.1,West,India,Anita,Online,14.2
+ORD00180,2023-05-06,CUST016,Customer 16,P012,Coffee Mug,Home,Kitchen,7.84,1,0.05,West,India,Anita,Offline,7.45
+ORD00181,2023-04-14,CUST014,Customer 14,P013,Headphones,Electronics,Audio,61.77,1,0.0,North,India,Neha,Offline,61.77
+ORD00182,2022-05-31,CUST019,Customer 19,P004,LED Lamp,Electronics,Lighting,29.53,1,0.1,West,India,Pooja,Offline,26.58
+ORD00183,2023-12-01,CUST002,Customer 2,P011,Backpack,Accessories,Bags,40.44,1,0.1,Central,India,Sneha,Offline,36.4
+ORD00184,2023-12-08,CUST012,Customer 12,P009,Running Shoes,Apparel,Footwear,82.98,2,0.0,Central,India,Sneha,Offline,165.96
+ORD00185,2024-06-23,CUST053,Customer 53,P012,Coffee Mug,Home,Kitchen,8.07,2,0.0,Central,India,Sneha,Offline,16.14
+ORD00186,2023-12-15,CUST030,Customer 30,P012,Coffee Mug,Home,Kitchen,7.95,1,0.1,West,India,Karan,Offline,7.16
+ORD00187,2022-05-08,CUST014,Customer 14,P005,Wireless Mouse,Electronics,Accessories,20.35,1,0.0,South,India,Neha,Online,20.35
+ORD00188,2023-05-09,CUST004,Customer 4,P006,Water Bottle,Home,Kitchen,10.52,1,0.15,North,India,Ravi,Online,8.94
+ORD00189,2023-09-02,CUST037,Customer 37,P004,LED Lamp,Electronics,Lighting,30.28,1,0.0,West,India,Karan,Offline,30.28
+ORD00190,2024-09-24,CUST076,Customer 76,P002,Comfort Sofa,Furniture,Sofas,379.48,1,0.0,South,India,Karan,Online,379.48
+ORD00191,2022-01-27,CUST057,Customer 57,P006,Water Bottle,Home,Kitchen,10.45,1,0.05,South,India,Karan,Online,9.93
+ORD00192,2024-03-31,CUST071,Customer 71,P012,Coffee Mug,Home,Kitchen,7.62,1,0.1,Central,India,Ravi,Offline,6.86
+ORD00193,2024-09-07,CUST062,Customer 62,P001,Classic Chair,Furniture,Chairs,48.43,1,0.05,North,India,Karan,Online,46.01
+ORD00194,2024-03-29,CUST053,Customer 53,P011,Backpack,Accessories,Bags,40.04,1,0.0,West,India,Neha,Online,40.04
+ORD00195,2022-05-29,CUST011,Customer 11,P010,T-Shirt,Apparel,Clothing,14.31,2,0.0,East,India,Anita,Offline,28.62
+ORD00196,2022-04-08,CUST055,Customer 55,P008,Ballpoint Pen,Stationery,Pens,1.4,2,0.15,East,India,Ravi,Online,2.38
+ORD00197,2022-03-10,CUST056,Customer 56,P005,Wireless Mouse,Electronics,Accessories,20.09,1,0.0,West,India,Neha,Online,20.09
+ORD00198,2022-12-31,CUST073,Customer 73,P007,Notebook A4,Stationery,Notebooks,4.16,2,0.0,West,India,Neha,Online,8.32
+ORD00199,2023-12-14,CUST040,Customer 40,P003,Office Desk,Furniture,Desks,199.15,2,0.0,South,India,Karan,Online,398.3
+ORD00200,2024-11-28,CUST035,Customer 35,P004,LED Lamp,Electronics,Lighting,32.65,2,0.1,North,India,Vikram,Online,58.77
+ORD00201,2022-06-21,CUST051,Customer 51,P013,Headphones,Electronics,Audio,61.86,1,0.0,Central,India,Vikram,Offline,61.86
+ORD00202,2024-03-27,CUST061,Customer 61,P015,Yoga Mat,Sports,Fitness,23.03,2,0.05,West,India,Karan,Offline,43.76
+ORD00203,2022-01-12,CUST062,Customer 62,P005,Wireless Mouse,Electronics,Accessories,20.75,2,0.05,Central,India,Aarav,Online,39.42
+ORD00204,2023-04-11,CUST012,Customer 12,P013,Headphones,Electronics,Audio,62.06,1,0.2,South,India,Pooja,Offline,49.65
+ORD00205,2022-02-16,CUST032,Customer 32,P011,Backpack,Accessories,Bags,40.85,1,0.0,North,India,Ravi,Online,40.85
+ORD00206,2022-09-07,CUST007,Customer 7,P003,Office Desk,Furniture,Desks,201.57,1,0.05,Central,India,Neha,Online,191.49
+ORD00207,2022-05-17,CUST048,Customer 48,P001,Classic Chair,Furniture,Chairs,49.5,2,0.05,West,India,Anita,Offline,94.05
+ORD00208,2023-01-07,CUST039,Customer 39,P005,Wireless Mouse,Electronics,Accessories,18.56,1,0.0,North,India,Pooja,Offline,18.56
+ORD00209,2023-09-07,CUST017,Customer 17,P012,Coffee Mug,Home,Kitchen,7.48,1,0.0,East,India,Anita,Online,7.48
+ORD00210,2022-05-11,CUST037,Customer 37,P011,Backpack,Accessories,Bags,42.82,1,0.0,South,India,Karan,Online,42.82
+ORD00211,2024-09-09,CUST039,Customer 39,P007,Notebook A4,Stationery,Notebooks,4.59,2,0.0,North,India,Pooja,Online,9.18
+ORD00212,2023-12-23,CUST033,Customer 33,P015,Yoga Mat,Sports,Fitness,22.58,2,0.05,East,India,Ravi,Online,42.9
+ORD00213,2024-06-12,CUST066,Customer 66,P001,Classic Chair,Furniture,Chairs,51.77,2,0.2,South,India,Karan,Offline,82.83
+ORD00214,2022-01-29,CUST062,Customer 62,P008,Ballpoint Pen,Stationery,Pens,1.5,1,0.0,North,India,Anita,Offline,1.5
+ORD00215,2024-01-18,CUST057,Customer 57,P012,Coffee Mug,Home,Kitchen,7.35,1,0.0,West,India,Karan,Offline,7.35
+ORD00216,2022-12-06,CUST005,Customer 5,P008,Ballpoint Pen,Stationery,Pens,1.54,2,0.0,North,India,Aarav,Offline,3.08
+ORD00217,2023-01-11,CUST030,Customer 30,P012,Coffee Mug,Home,Kitchen,8.17,1,0.0,East,India,Karan,Online,8.17
+ORD00218,2024-08-06,CUST079,Customer 79,P002,Comfort Sofa,Furniture,Sofas,413.84,1,0.0,South,India,Aarav,Offline,413.84
+ORD00219,2024-08-21,CUST012,Customer 12,P010,T-Shirt,Apparel,Clothing,15.42,5,0.1,North,India,Ravi,Offline,69.39
+ORD00220,2022-01-11,CUST062,Customer 62,P009,Running Shoes,Apparel,Footwear,73.86,1,0.0,West,India,Karan,Online,73.86
+ORD00221,2023-07-18,CUST004,Customer 4,P010,T-Shirt,Apparel,Clothing,15.88,1,0.0,West,India,Anita,Online,15.88
+ORD00222,2022-08-14,CUST057,Customer 57,P008,Ballpoint Pen,Stationery,Pens,1.62,1,0.0,East,India,Vikram,Offline,1.62
+ORD00223,2022-09-16,CUST006,Customer 6,P006,Water Bottle,Home,Kitchen,10.25,1,0.0,North,India,Ravi,Offline,10.25
+ORD00224,2024-11-09,CUST061,Customer 61,P007,Notebook A4,Stationery,Notebooks,4.77,1,0.0,West,India,Karan,Offline,4.77
+ORD00225,2024-04-29,CUST062,Customer 62,P014,Smartwatch,Electronics,Wearables,144.52,2,0.0,Central,India,Aarav,Offline,289.04
+ORD00226,2023-08-03,CUST014,Customer 14,P002,Comfort Sofa,Furniture,Sofas,385.71,2,0.0,East,India,Karan,Offline,771.42
+ORD00227,2024-08-09,CUST067,Customer 67,P002,Comfort Sofa,Furniture,Sofas,395.39,1,0.1,West,India,Aarav,Offline,355.85
+ORD00228,2022-06-19,CUST009,Customer 9,P007,Notebook A4,Stationery,Notebooks,4.1,1,0.15,North,India,Pooja,Offline,3.48
+ORD00229,2024-08-12,CUST079,Customer 79,P010,T-Shirt,Apparel,Clothing,15.03,4,0.0,West,India,Anita,Online,60.12
+ORD00230,2024-03-06,CUST069,Customer 69,P004,LED Lamp,Electronics,Lighting,29.04,5,0.0,East,India,Ravi,Offline,145.2
+ORD00231,2022-08-12,CUST062,Customer 62,P008,Ballpoint Pen,Stationery,Pens,1.59,1,0.05,West,India,Neha,Online,1.51
+ORD00232,2022-08-04,CUST019,Customer 19,P011,Backpack,Accessories,Bags,40.68,2,0.0,Central,India,Pooja,Online,81.36
+ORD00233,2023-07-25,CUST059,Customer 59,P005,Wireless Mouse,Electronics,Accessories,19.05,1,0.15,Central,India,Aarav,Offline,16.19
+ORD00234,2022-12-22,CUST063,Customer 63,P002,Comfort Sofa,Furniture,Sofas,380.04,2,0.0,South,India,Neha,Offline,760.08
+ORD00235,2022-05-13,CUST045,Customer 45,P002,Comfort Sofa,Furniture,Sofas,395.67,1,0.05,South,India,Anita,Offline,375.89
+ORD00236,2022-03-23,CUST002,Customer 2,P009,Running Shoes,Apparel,Footwear,80.58,2,0.0,East,India,Vikram,Offline,161.16
+ORD00237,2022-10-22,CUST066,Customer 66,P008,Ballpoint Pen,Stationery,Pens,1.56,5,0.05,South,India,Anita,Online,7.41
+ORD00238,2024-05-15,CUST060,Customer 60,P007,Notebook A4,Stationery,Notebooks,4.16,1,0.1,South,India,Ravi,Online,3.74
+ORD00239,2024-10-04,CUST070,Customer 70,P005,Wireless Mouse,Electronics,Accessories,20.66,1,0.0,West,India,Sneha,Offline,20.66
+ORD00240,2022-02-06,CUST022,Customer 22,P014,Smartwatch,Electronics,Wearables,128.45,3,0.05,North,India,Karan,Offline,366.08
+ORD00241,2024-01-01,CUST064,Customer 64,P014,Smartwatch,Electronics,Wearables,127.63,1,0.0,Central,India,Anita,Online,127.63
+ORD00242,2023-04-19,CUST050,Customer 50,P008,Ballpoint Pen,Stationery,Pens,1.51,5,0.05,Central,India,Anita,Offline,7.17
+ORD00243,2023-12-17,CUST036,Customer 36,P006,Water Bottle,Home,Kitchen,10.54,1,0.0,Central,India,Vikram,Offline,10.54
+ORD00244,2024-11-22,CUST006,Customer 6,P015,Yoga Mat,Sports,Fitness,27.15,1,0.1,East,India,Pooja,Online,24.43
+ORD00245,2023-04-04,CUST058,Customer 58,P010,T-Shirt,Apparel,Clothing,15.51,1,0.1,West,India,Pooja,Offline,13.96
+ORD00246,2024-06-05,CUST029,Customer 29,P001,Classic Chair,Furniture,Chairs,49.87,2,0.0,East,India,Anita,Offline,99.74
+ORD00247,2024-08-31,CUST022,Customer 22,P007,Notebook A4,Stationery,Notebooks,4.6,2,0.2,South,India,Anita,Online,7.36
+ORD00248,2023-07-24,CUST038,Customer 38,P003,Office Desk,Furniture,Desks,201.93,1,0.0,Central,India,Sneha,Online,201.93
+ORD00249,2024-10-05,CUST025,Customer 25,P014,Smartwatch,Electronics,Wearables,133.26,1,0.0,West,India,Neha,Offline,133.26
+ORD00250,2024-12-19,CUST046,Customer 46,P001,Classic Chair,Furniture,Chairs,54.29,1,0.0,South,India,Vikram,Online,54.29
